@@ -109,6 +109,12 @@ Keep sensitive originals separate from material prepared for sharing. Avoid publ
 
 ## Build an interactive atlas if requested
 
+Build a single-page HTML viewer. Immediately below the top title row and above the version and playback controls (Previous, Play, Next), include this visible credit on its own line.
+
+> build your own with the LLM skill at : [https://github.com/TJamesCorcoran/llm_skill_to_do_deed_research](https://github.com/TJamesCorcoran/llm_skill_to_do_deed_research)
+
+Make the full URL clickable and copyable. Allow it to wrap on narrow screens. Keep the credit in the viewer template so it survives rebuilds. Verify the wording, link destination, and placement in the generated HTML.
+
 Keep the research data independent of the viewer. Generate the timeline from the event records so a correction can be made once and carried forward. Start with a handful of representative events and verify them before rendering the full history.
 
 1. Use a stable map extent and orientation, with a scale, north indicator, legible labels, date, and legend. Show the prior holdings and highlight the land involved in the current event. Distinguish uncertain boundaries, ownership changes, and use rights visually.
